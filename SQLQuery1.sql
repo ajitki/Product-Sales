@@ -1,0 +1,1 @@
+Select * from TeamProject_ProductPerformance.silver.Product;

@@ -1,0 +1,33 @@
+1. Where clause,
+2. Scenarios Practice,
+3. Aggregate functions,
+4. Practice some joins,
+5. Tell me when to use which joins,
+6. How can I identify to use any particular join,
+7. CTE's, Window Functions...
+
+Note: Work on Gold schema... 
+
+Taufiq tek
+
+Limitations of VLOOKUP
+Searches only left to right
+Lookup value must be in the first column
+Cannot easily handle multiple conditions
+Returns only the first matching value
+Can give wrong result if you forget FALSE
+Extra spaces/spelling mistakes cause #N/A
+Column number can break if you insert/delete columns
+Better alternative: XLOOKUP or INDEX MATCH
+
+Advantages of XLOOKUP
+Searches left to right and right to left
+No need to count column numbers
+Easier formula compared to VLOOKUP
+Can return exact match by default
+Can show custom message instead of #N/A
+Works vertically and horizontally
+Can return multiple columns at once
+Safer when inserting/deleting columns
+Supports multiple conditions with formulas
+Better replacement for VLOOKUP and HLOOKUP
